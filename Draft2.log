@@ -1,0 +1,21 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Admin\Documents\LTspice\Draft2.net
+Start Time: Tue Dec  8 17:10:55 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping failed to find operating point. Use".option gminsteps=0" to skip all Gmin stepping.
+Starting source stepping with srcstepmethod=0
+Source stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.127 seconds.
+Total iterations: 30914
+
+Files loaded:
+C:\Users\Admin\Documents\LTspice\Draft2.net
+C:\Users\Admin\AppData\Local\LTspice\lib\sub\LTC.lib
+

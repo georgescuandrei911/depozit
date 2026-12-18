@@ -1,0 +1,84 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Admin\Documents\LTspice\CEL.net
+Start Time: Sat Dec 12 18:28:00 2026
+
+.step poz=0.1
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Early termination of direct N-R iteration.
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step poz=0.2
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step poz=0.3
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step poz=0.4
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step poz=0.5
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step poz=0.6
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step poz=0.7
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step poz=0.8
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step poz=0.9
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 749.050 seconds.
+Total iterations: 3906139
+
+Files loaded:
+C:\Users\Admin\Documents\LTspice\CEL.net
+C:\Users\Admin\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Admin\AppData\Local\LTspice\lib\sub\LT1083.lib
+C:\Users\Admin\AppData\Local\LTspice\lib\sub\LTC.lib
+
+
+Measurement: p_avg
+  step	AVG(-V(9V)*I(V1))	FROM	TO
+     1	0.0972271319733	4	5
+     2	0.0972988902039	4	5
+     3	0.0974184592283	4	5
+     4	0.0975858246639	4	5
+     5	0.0978011912281	4	5
+     6	0.0980644459506	4	5
+     7	0.0983757801544	4	5
+     8	0.0987357614402	4	5
+     9	0.0991447908611	4	5
